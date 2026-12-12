@@ -14,4 +14,5 @@
 
 ## License
 
-MIT
+[CC BY-NC 4.0](LICENSE) — 非商业使用，须署名；禁止商用。
+Non-commercial use only, with attribution. Commercial use is not permitted.
